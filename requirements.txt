@@ -1,0 +1,8 @@
+numpy
+opencv-python
+Pillow
+pywin32
+rapidfuzz
+rapidocr-onnxruntime
+onnxruntime-gpu
+torch

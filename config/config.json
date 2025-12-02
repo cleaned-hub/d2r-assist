@@ -1,0 +1,15 @@
+{
+  "window_title": "Diablo II: Resurrected",
+  "use_gpu": true,
+  "show_overlay": true,
+  "show_all_text": false,
+  "show_labels": true,
+  "fuzzy_cutoff": 0.75,
+  "min_confidence": 0.5,
+  "region": [
+    265,
+    186,
+    1433,
+    647
+  ]
+}
